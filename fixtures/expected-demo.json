@@ -1,0 +1,25 @@
+{
+  "scenarios": {
+    "artifact_drift": {
+      "green_percent": 0,
+      "phase": "APPROVED"
+    },
+    "error_budget": {
+      "green_percent": 0,
+      "phase": "ROLLED_BACK"
+    },
+    "healthy": {
+      "green_percent": 100,
+      "phase": "COMPLETE"
+    },
+    "missing_observation": {
+      "green_percent": 10,
+      "phase": "HOLD_UNCERTAIN"
+    },
+    "validated_manual_fallback": {
+      "green_percent": 0,
+      "phase": "ROLLED_BACK"
+    }
+  },
+  "simulation_only": true
+}

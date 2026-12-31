@@ -1,0 +1,20 @@
+{
+  "baseline_sha": "232e0d61f96e2e37365608d847ef28cb4ec5fae0135e0c655c46c04cffe94733",
+  "candidate_sha": "2a7dd4e05b6d96ffcdf0ce1e13a86850c066599c35b55727f98f7a2632bf80ac",
+  "contract": {
+    "capabilities": [
+      "forecast",
+      "status"
+    ],
+    "mode": "read-only",
+    "protocol": "http-json",
+    "schema": "weather-v1"
+  },
+  "observed_tick": 0,
+  "probes": {
+    "boot": "PASS",
+    "contract": "PASS",
+    "health": "PASS",
+    "readiness": "PASS"
+  }
+}
